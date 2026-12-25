@@ -1,0 +1,15 @@
+/home/mihajlo/Desktop/prezentacije_za_sk/automatOOP/automat/bin/Debug/net8.0-windows/Automat
+/home/mihajlo/Desktop/prezentacije_za_sk/automatOOP/automat/bin/Debug/net8.0-windows/Automat.deps.json
+/home/mihajlo/Desktop/prezentacije_za_sk/automatOOP/automat/bin/Debug/net8.0-windows/Automat.runtimeconfig.json
+/home/mihajlo/Desktop/prezentacije_za_sk/automatOOP/automat/bin/Debug/net8.0-windows/Automat.dll
+/home/mihajlo/Desktop/prezentacije_za_sk/automatOOP/automat/bin/Debug/net8.0-windows/Automat.pdb
+/home/mihajlo/Desktop/prezentacije_za_sk/automatOOP/automat/obj/Debug/net8.0-windows/Automat.GeneratedMSBuildEditorConfig.editorconfig
+/home/mihajlo/Desktop/prezentacije_za_sk/automatOOP/automat/obj/Debug/net8.0-windows/Automat.AssemblyInfoInputs.cache
+/home/mihajlo/Desktop/prezentacije_za_sk/automatOOP/automat/obj/Debug/net8.0-windows/Automat.AssemblyInfo.cs
+/home/mihajlo/Desktop/prezentacije_za_sk/automatOOP/automat/obj/Debug/net8.0-windows/Automat.csproj.CoreCompileInputs.cache
+/home/mihajlo/Desktop/prezentacije_za_sk/automatOOP/automat/obj/Debug/net8.0-windows/Automat.sourcelink.json
+/home/mihajlo/Desktop/prezentacije_za_sk/automatOOP/automat/obj/Debug/net8.0-windows/Automat.dll
+/home/mihajlo/Desktop/prezentacije_za_sk/automatOOP/automat/obj/Debug/net8.0-windows/refint/Automat.dll
+/home/mihajlo/Desktop/prezentacije_za_sk/automatOOP/automat/obj/Debug/net8.0-windows/Automat.pdb
+/home/mihajlo/Desktop/prezentacije_za_sk/automatOOP/automat/obj/Debug/net8.0-windows/Automat.genruntimeconfig.cache
+/home/mihajlo/Desktop/prezentacije_za_sk/automatOOP/automat/obj/Debug/net8.0-windows/ref/Automat.dll

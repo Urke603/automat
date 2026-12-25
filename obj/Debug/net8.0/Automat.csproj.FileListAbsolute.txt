@@ -1,0 +1,5 @@
+/home/mihajlo/Desktop/prezentacije_za_sk/automatOOP/automat/obj/Debug/net8.0/Automat.GeneratedMSBuildEditorConfig.editorconfig
+/home/mihajlo/Desktop/prezentacije_za_sk/automatOOP/automat/obj/Debug/net8.0/Automat.AssemblyInfoInputs.cache
+/home/mihajlo/Desktop/prezentacije_za_sk/automatOOP/automat/obj/Debug/net8.0/Automat.AssemblyInfo.cs
+/home/mihajlo/Desktop/prezentacije_za_sk/automatOOP/automat/obj/Debug/net8.0/Automat.csproj.CoreCompileInputs.cache
+/home/mihajlo/Desktop/prezentacije_za_sk/automatOOP/automat/obj/Debug/net8.0/Automat.sourcelink.json
