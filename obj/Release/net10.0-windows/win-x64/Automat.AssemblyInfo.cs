@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Automat")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ef31b2bf75553c32f4048a0606c899cac3815686")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+30458d678b3db3b54dba9c75578e340c523854a4")]
 [assembly: System.Reflection.AssemblyProductAttribute("Automat")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Automat")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
